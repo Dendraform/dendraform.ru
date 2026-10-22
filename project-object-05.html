@@ -124,6 +124,23 @@
   gtag('config', 'G-0LQVMCHBKW');
 </script>
   
+<style>
+/* Information block: this project only. */
+.dendra-intro { width:100%; padding:24px 40px 0; }
+.dendra-intro h1 { font-size:clamp(28px, 2.5vw, 36px); line-height:1.2; font-weight:600; margin:0 0 32px; }
+.dendra-intro-grid { display:grid; grid-template-columns:minmax(240px, 1fr) minmax(0, 2fr); gap:48px; max-width:1120px; }
+.dendra-facts { font-size:14px; line-height:1.7; }
+.dendra-facts p + p { margin-top:8px; }
+.dendra-facts strong { font-weight:600; }
+.dendra-copy { max-width:720px; color:#ddd; font-size:16px; line-height:1.75; }
+.dendra-copy p + p { margin-top:20px; }
+@media(max-width:800px) {
+  .dendra-intro { padding:20px 16px 0; }
+  .dendra-intro h1 { margin-bottom:24px; }
+  .dendra-intro-grid { grid-template-columns:minmax(0,1fr); gap:24px; }
+  .dendra-copy { font-size:15px; line-height:1.7; }
+}
+</style>
 </head>
 <body class="project-single">
 
@@ -148,6 +165,21 @@
 
 
   <!-- Галерея проекта -->
+  <section class="dendra-intro" aria-labelledby="dendra-title">
+    <h1 id="dendra-title">Колония</h1>
+    <div class="dendra-intro-grid">
+      <div class="dendra-facts">
+        <p><strong>2020–2026</strong></p>
+        <p><strong>69 × 20 × 20 см</strong></p>
+        <p><strong>Дерево / краска / поталь / лак</strong></p>
+      </div>
+      <div class="dendra-copy">
+        <p>Экспериментальный объект и одна из первых проб в работе с материалами и объёмом. Проект стал пространством для долгого поиска, сочетания форм и проверки различных способов сборки.</p>
+        <p>Попытка перенести абстрактную композицию из плоскости картины в физическое пространство.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="project-gallery">
     <div class="project-item"><img src="images/object-05-01.jpg" alt="Колония — общий вид" data-index="0"></div>
     <div class="project-item"><img src="images/object-05-02.jpg" alt="Колония — обратная сторона" data-index="1"></div>
@@ -156,13 +188,6 @@
     <div class="project-item"><img src="images/object-05-05.jpg" alt="Колония — древесные корни, акрил и лак" data-index="4"></div>
   </section>
 
-  <!-- Описание -->
-  <aside class="project-description">
-    <h1>Колония</h1>
-    <p class="project-category">Objects · 70 × 20 × 20 см</p>
-    <p>Экспериментальная композиция из древесных корней и сосновых шаров. Работа начиналась как опыт с формой, цветом и фактурой, но постепенно приобрела самостоятельный характер. Шары разрастаются по поверхности корней, превращая природную основу в подобие живой колонии.</p>
-    <p>Материалы: корни деревьев, сосна, акриловые краски, глянцевый лак.</p>
-  </aside>
   <nav class="project-back-nav project-back-nav--bottom" aria-label="Навигация по проектам">
     <a class="project-back-link" href="projects.html" aria-label="Вернуться ко всем проектам">← Все проекты</a>
   </nav>

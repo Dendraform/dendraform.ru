@@ -187,6 +187,23 @@
 </script>
 
 
+<style>
+/* Information block: this project only. */
+.dendra-intro { width:100%; padding:24px 40px 0; }
+.dendra-intro h1 { font-size:clamp(28px, 2.5vw, 36px); line-height:1.2; font-weight:600; margin:0 0 32px; }
+.dendra-intro-grid { display:grid; grid-template-columns:minmax(240px, 1fr) minmax(0, 2fr); gap:48px; max-width:1120px; }
+.dendra-facts { font-size:14px; line-height:1.7; }
+.dendra-facts p + p { margin-top:8px; }
+.dendra-facts strong { font-weight:600; }
+.dendra-copy { max-width:720px; color:#ddd; font-size:16px; line-height:1.75; }
+.dendra-copy p + p { margin-top:20px; }
+@media(max-width:800px) {
+  .dendra-intro { padding:20px 16px 0; }
+  .dendra-intro h1 { margin-bottom:24px; }
+  .dendra-intro-grid { grid-template-columns:minmax(0,1fr); gap:24px; }
+  .dendra-copy { font-size:15px; line-height:1.7; }
+}
+</style>
 </head>
 <body class="project-single">
 
@@ -209,6 +226,21 @@
     <a class="project-back-link" href="projects.html" aria-label="Вернуться ко всем проектам">← Все проекты</a>
   </nav>
 
+
+  <section class="dendra-intro" aria-labelledby="dendra-title">
+    <h1 id="dendra-title">Дендраформа</h1>
+    <div class="dendra-intro-grid">
+      <div class="dendra-facts">
+        <p><strong>2022</strong></p>
+        <p><strong>50 × 65 × 44 см</strong></p>
+        <p><strong>Дерево / клей / акрил / поталь</strong></p>
+      </div>
+      <div class="dendra-copy">
+        <p>Форма корня, дополненная золотыми гроздьями пикселей. В объекте соединяются увядающая органика, строгая геометрия и генеративная эстетика размножающихся элементов.</p>
+        <p>«Дендраформа» стала первым масштабным проектом этого направления — самостоятельным интерьерным объектом для дома, офиса или общественного пространства.</p>
+      </div>
+    </div>
+  </section>
 
   <!-- Галерея проекта -->
  <section class="project-gallery">
@@ -233,17 +265,7 @@
   <div class="project-item"><img src="images/object-01-19.jpg" alt="Дендраформа" data-index="18"></div>
 </section>
   
-  <!-- Описание -->
-  <aside class="project-description">
-    <h1>Дендраформа</h1>
-    <p class="project-category">Objects</p>
 
-    <p>
-      Дендраформа explores material tension, balance and form.
-      The project focuses on raw textures and sculptural presence.
-      Each piece is carefully composed to fill the space и interact with light.
-    </p>
-  </aside>
   <nav class="project-back-nav project-back-nav--bottom" aria-label="Навигация по проектам">
     <a class="project-back-link" href="projects.html" aria-label="Вернуться ко всем проектам">← Все проекты</a>
   </nav>

@@ -132,6 +132,24 @@
   gtag('config', 'G-0LQVMCHBKW');
 </script>
   
+<style>
+/* Information block: this project only. */
+.dendra-intro { width:100%; padding:24px 40px 0; }
+.dendra-intro h1 { font-size:clamp(28px, 2.5vw, 36px); line-height:1.2; font-weight:600; margin:0 0 32px; }
+.dendra-intro-grid { display:grid; grid-template-columns:minmax(240px, 1fr) minmax(0, 2fr); gap:48px; max-width:1120px; }
+.dendra-facts { font-size:14px; line-height:1.7; }
+.dendra-facts p + p { margin-top:8px; }
+.dendra-facts strong { font-weight:600; }
+.dendra-copy { max-width:720px; color:#ddd; font-size:16px; line-height:1.75; }
+.dendra-copy p + p { margin-top:20px; }
+@media(max-width:800px) {
+  .dendra-intro { padding:20px 16px 0; }
+  .dendra-intro h1 { margin-bottom:24px; }
+  .dendra-intro-grid { grid-template-columns:minmax(0,1fr); gap:24px; }
+  .dendra-copy { font-size:15px; line-height:1.7; }
+}
+</style>
+<style>@media(max-width:600px){.dendra-intro{width:calc(100% - 40px);}}</style>
 </head>
 <body class="project-single">
 
@@ -156,6 +174,20 @@
 
 
   <!-- Галерея проекта -->
+  <section class="dendra-intro" aria-labelledby="dendra-title">
+    <h1 id="dendra-title">Сдвиг</h1>
+    <div class="dendra-intro-grid">
+      <div class="dendra-facts">
+        <p><strong>2026</strong></p>
+        <p><strong>73 × 54 × 13 см</strong></p>
+        <p><strong>Дерево / акрил / поталь</strong></p>
+      </div>
+      <div class="dendra-copy">
+        <p>Композиция, собранная из простых рубленых плашек. Неравномерные края и выраженная фактура дерева создают ритм, напряжение и ощущение направленного движения.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="project-gallery" aria-label="Фотографии проекта Сдвиг">
     <div class="project-item"><img src="images/Shift/Shift-2.jpg" alt="Сдвиг — общий вид" data-index="0" decoding="async"></div>
     <div class="project-item"><img src="images/Shift/Shift-1.jpg" alt="Сдвиг — фотография 2" data-index="1" decoding="async"></div>
@@ -170,11 +202,7 @@
     <div class="project-item"><img src="images/Shift/Shift-11.jpg" alt="Сдвиг — фотография 11" data-index="10" loading="lazy" decoding="async"></div>
   </section>
 
-  <aside class="project-description">
-    <h1>Сдвиг</h1>
-    <p class="project-category">Objects</p>
-    <p>Смещённые плоскости складываются в ступенчатый силуэт. Тёмная фактура и золотистые акценты подчёркивают ритм граней, а изогнутая опора связывает верхнюю часть с основанием. В галерее — общий вид, разные ракурсы и детали объекта.</p>
-  </aside>
+
   <nav class="project-back-nav project-back-nav--bottom" aria-label="Навигация по проектам">
     <a class="project-back-link" href="projects.html" aria-label="Вернуться ко всем проектам">← Все проекты</a>
   </nav>

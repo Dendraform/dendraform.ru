@@ -68,6 +68,23 @@
   gtag('config', 'G-0LQVMCHBKW');
 </script>
 
+<style>
+/* Information block: this project only. */
+.dendra-intro { width:100%; padding:24px 40px 0; }
+.dendra-intro h1 { font-size:clamp(28px, 2.5vw, 36px); line-height:1.2; font-weight:600; margin:0 0 32px; }
+.dendra-intro-grid { display:grid; grid-template-columns:minmax(240px, 1fr) minmax(0, 2fr); gap:48px; max-width:1120px; }
+.dendra-facts { font-size:14px; line-height:1.7; }
+.dendra-facts p + p { margin-top:8px; }
+.dendra-facts strong { font-weight:600; }
+.dendra-copy { max-width:720px; color:#ddd; font-size:16px; line-height:1.75; }
+.dendra-copy p + p { margin-top:20px; }
+@media(max-width:800px) {
+  .dendra-intro { padding:20px 16px 0; }
+  .dendra-intro h1 { margin-bottom:24px; }
+  .dendra-intro-grid { grid-template-columns:minmax(0,1fr); gap:24px; }
+  .dendra-copy { font-size:15px; line-height:1.7; }
+}
+</style>
 </head>
 <body class="project-single">
 
@@ -92,6 +109,21 @@
 
 
   <!-- Галерея проекта -->
+  <section class="dendra-intro" aria-labelledby="dendra-title">
+    <h1 id="dendra-title">Реактор</h1>
+    <div class="dendra-intro-grid">
+      <div class="dendra-facts">
+        <p><strong>2024</strong></p>
+        <p><strong>40 × 40 × 40 см</strong></p>
+        <p><strong>Дерево / корни рябины / акрил / клей / лак</strong></p>
+      </div>
+      <div class="dendra-copy">
+        <p>Сложная структура, заключённая во внешнюю оболочку из кубических форм и расходящихся лучей.</p>
+        <p>Соединение корней и деревянных кубов стало экспериментом над самоподдерживающейся конструкцией, в которой хаотичное развитие удерживается собственной геометрией.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="project-gallery">
     <div class="project-item"><img src="images/object-02-01.jpg" alt="Реактор" data-index="0"></div>
     <div class="project-item"><img src="images/object-02-02.jpg" alt="Реактор" data-index="1"></div>
@@ -104,12 +136,6 @@
     <div class="project-item"><img src="images/object-02.jpg" alt="Реактор" data-index="8"></div>
   </section>
 
-  <!-- Описание -->
-  <aside class="project-description">
-    <h1>Реактор</h1>
-    <p class="project-category">Objects</p>
-    <p>Реактор continues exploring material tension, balance and sculptural forms. Each piece interacts uniquely with light.</p>
-  </aside>
   <nav class="project-back-nav project-back-nav--bottom" aria-label="Навигация по проектам">
     <a class="project-back-link" href="projects.html" aria-label="Вернуться ко всем проектам">← Все проекты</a>
   </nav>
