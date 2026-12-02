@@ -195,44 +195,44 @@
 
 <main class="projects-list">
   <a href="project-object-01.html" class="project-card large">
-    <div class="project-image"><img src="images/object-cover-01.jpg" alt="Дендраформа"></div>
+    <div class="project-image"><img src="images/object-cover-01.jpg" alt="Дендраформа" decoding="async" fetchpriority="high"></div>
     <div class="project-meta"><h2>Дендраформа</h2><span>Objects</span></div>
   </a>
 
   <a href="project-object-02.html" class="project-card small">
-    <div class="project-image"><img src="images/object-cover-02.jpg" alt="Реактор"></div>
+    <div class="project-image"><img src="images/object-cover-02.jpg" alt="Реактор" decoding="async"></div>
     <div class="project-meta"><h2>Реактор</h2><span>Objects</span></div>
   </a>
 
   <a href="project-object-03.html" class="project-card small">
-    <div class="project-image"><img src="images/object-cover-03.jpg" alt="Ветвь"></div>
+    <div class="project-image"><img src="images/object-cover-03.jpg" alt="Ветвь" loading="lazy" decoding="async"></div>
     <div class="project-meta"><h2>Ветвь</h2><span>Objects</span></div>
   </a>
 
   <a href="project-object-04.html" class="project-card large">
-    <div class="project-image"><img src="images/object-cover-04.jpg" alt="Факел"></div>
+    <div class="project-image"><img src="images/object-cover-04.jpg" alt="Факел" loading="lazy" decoding="async"></div>
     <div class="project-meta"><h2>Факел</h2><span>Objects</span></div>
   </a>
 
   <a href="project-object-05.html" class="project-card small">
-    <div class="project-image"><img src="images/object-05-cover-v2.jpg" alt="Колония — композиция из древесных корней и сосновых шаров"></div>
+    <div class="project-image"><img src="images/object-05-cover-v2.jpg" alt="Колония — композиция из древесных корней и сосновых шаров" loading="lazy" decoding="async"></div>
     <div class="project-meta"><h2>Колония</h2><span>Objects</span></div>
   </a>
 
   <a href="project-jewelry.html" class="project-card small">
-    <div class="project-image"><img src="images/accessories/aequilibrium-01.webp" alt="Авторские амулеты Dendraform"></div>
+    <div class="project-image"><img src="images/accessories/aequilibrium-01.webp" alt="Авторские амулеты Dendraform" loading="lazy" decoding="async"></div>
     <div class="project-meta"><h2>Аксессуары</h2><span>Амулеты</span></div>
   </a>
 
   <a href="project-object-06.html" class="project-card large">
     <div class="project-image">
-      <video src="images/Hex/Hex-web.mp4" poster="images/Hex/Hex_03.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Гекс — вращающийся художественный объект"></video>
+      <video data-src="images/Hex/Hex-web.mp4" poster="images/Hex/Hex_03.jpg" autoplay muted loop playsinline preload="none" aria-label="Гекс — вращающийся художественный объект"></video>
     </div>
     <div class="project-meta"><h2>Гекс</h2><span>Objects</span></div>
   </a>
   <a href="project-object-07.html" class="project-card small">
     <div class="project-image">
-      <img src="images/Shift/Shift-2.jpg" alt="Сдвиг — художественный объект">
+      <img src="images/Shift/Shift-2.jpg" alt="Сдвиг — художественный объект" loading="lazy" decoding="async">
     </div>
     <div class="project-meta"><h2>Сдвиг</h2><span>Objects</span></div>
   </a>
@@ -277,6 +277,27 @@ document.addEventListener("DOMContentLoaded", function() {
   });
 
   if(projects.length) projects[0].classList.add('current');
+
+  const lazyVideos = document.querySelectorAll('video[data-src]');
+  const loadVideo = video => {
+    if(video.src) return;
+    video.src = video.dataset.src;
+    video.load();
+    video.play().catch(() => {});
+  };
+
+  if('IntersectionObserver' in window) {
+    const videoObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(!entry.isIntersecting) return;
+        loadVideo(entry.target);
+        videoObserver.unobserve(entry.target);
+      });
+    }, { rootMargin: '400px 0px' });
+    lazyVideos.forEach(video => videoObserver.observe(video));
+  } else {
+    lazyVideos.forEach(loadVideo);
+  }
 });
 </script>
 
